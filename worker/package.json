@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@marcbachmann/cel-js": "8.0.0",
-    "jose": "6.2.19",
+    "jose": "6.3.0",
     "linkedom": "0.18.13",
     "valibot": "1.6.0"
   },
