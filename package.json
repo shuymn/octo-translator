@@ -16,7 +16,7 @@
     "test": "vitest run && pnpm --filter octo-translator-worker run test"
   },
   "dependencies": {
-    "valibot": "1.5.0"
+    "valibot": "1.6.0"
   },
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
