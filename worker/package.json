@@ -10,7 +10,7 @@
     "deploy": "node scripts/deploy.mjs"
   },
   "dependencies": {
-    "@marcbachmann/cel-js": "8.0.0",
+    "@marcbachmann/cel-js": "8.0.1",
     "jose": "6.3.1",
     "linkedom": "0.18.13",
     "valibot": "1.6.0"
